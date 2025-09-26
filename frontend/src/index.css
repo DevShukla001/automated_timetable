@@ -1,0 +1,26 @@
+/* src/index.css (complete) */
+:root {
+  --accent: #2563eb;
+  --muted: #6b7280;
+  --bg: #f8fafc;
+}
+* { box-sizing: border-box; }
+body { margin:0; font-family: Inter, Arial, sans-serif; background: var(--bg); color:#111;}
+.page { max-width:1100px; margin:28px auto; padding:18px; }
+header { display:flex; align-items:center; justify-content:space-between; gap:12px; }
+h1 { margin:0; }
+.controls { display:flex; gap:8px; }
+button { border:none; padding:10px 12px; border-radius:8px; cursor:pointer; }
+button.primary { background:var(--accent); color:white; }
+button.ghost { background:transparent; border:1px solid #e6e6e6; color:var(--muted); }
+.editor { background:#fff; padding:12px; border-radius:10px; margin:12px 0; box-shadow:0 6px 18px rgba(0,0,0,0.04); }
+.editorRow { display:flex; gap:8px; align-items:center; flex-wrap:wrap; }
+.editor input { padding:8px; border-radius:8px; border:1px solid #e6e6e6; }
+.gridWrap { margin-top:14px; overflow-x:auto; }
+.timetable { width:100%; border-collapse:collapse; background:#fff; }
+.timetable th, .timetable td { border:1px solid #e6e6e6; padding:12px; text-align:center; min-width:120px; }
+.dayCell { font-weight:700; background:#fafafa; }
+.subj { font-weight:700; margin-bottom:6px; }
+.teacher, .room { font-size:13px; opacity:0.9; }
+.hint { margin-top:20px; padding:14px; background:#fff; border-radius:8px; box-shadow:0 6px 18px rgba(0,0,0,0.04); text-align:center; }
+footer { margin-top:14px; color:var(--muted); text-align:center; }

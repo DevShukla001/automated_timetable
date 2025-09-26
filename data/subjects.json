@@ -1,0 +1,6 @@
+[
+  {"code": "MATH", "name": "Mathematics", "teacher": "T1", "hours": 4},
+  {"code": "PHYS", "name": "Physics", "teacher": "T2", "hours": 3},
+  {"code": "CHEM", "name": "Chemistry", "teacher": "T3", "hours": 3},
+  {"code": "CS",   "name": "Computer Science", "teacher": "T1", "hours": 2}
+]
